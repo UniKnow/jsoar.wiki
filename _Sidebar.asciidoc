@@ -2,6 +2,7 @@ ifdef::env-github[:relfilesuffix: ]
 ifndef::env-github[:relfilesuffix: .asciidoc]
 
 *link:glossary{relfilesuffix}[Glossary]*
+* link:decision-log/decision-log{relfilesuffix}[Decision log]
 
 '''
 
