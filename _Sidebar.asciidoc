@@ -2,7 +2,6 @@ ifdef::env-github[:relfilesuffix: ]
 ifndef::env-github[:relfilesuffix: .asciidoc]
 
 *link:glossary{relfilesuffix}[Glossary]*
-* link:decision-log/decision-log{relfilesuffix}[Decision log]
 
 '''
 
@@ -14,7 +13,7 @@ ifndef::env-github[:relfilesuffix: .asciidoc]
 
 '''
 
-.*link:sad/overview{relfilesuffix}[Software Architecture Document]*
+.*link:sad/sad-overview{relfilesuffix}[Software Architecture Document]*
 [%collapsible]
 ====
 * link:sad/Context{relfilesuffix}[Context]
